@@ -2190,8 +2190,46 @@ export const FLOWERS: Flower[] = [
     epigraphSource: 'Song of Solomon 2:1 (King James Version)',
   },
   {
-    id: 'lily',
+    id: 'lupine',
     plate: 'PLATE LVIII',
+    name: 'Lupine',
+    latin: 'Lupinus polyphyllus',
+    family: 'Fabaceae',
+    season: 'Early Summer',
+    meaning: 'Imagination · Voracious Spirit',
+    sentiments: ['Imagination', 'Creativity', 'Admiration', 'Happiness', 'Wonder'],
+    accent: '#594894',
+    image: '/plates/lupine.jpg',
+    pins: [
+      {
+        x: 50,
+        y: 36,
+        label: 'Indigo & lilac pea spire',
+        note: 'Scores of hooded, pea-shaped blossoms stack in dense whorls up a tapered candle-like raceme, opening from deepest indigo below to soft lilac buds above.',
+      },
+      {
+        x: 36,
+        y: 63,
+        label: 'Palmate leaflet wheel',
+        note: 'Nine to fifteen narrow, lance-shaped leaflets radiate evenly from the tip of each long petiole like the spokes of a green parasol.',
+      },
+      {
+        x: 73,
+        y: 78,
+        label: 'Floret & fuzzy legume study',
+        note: 'Dissection pairs a single banner-and-keel blossom with a softly bristled green seed pod that twists open at maturity to scatter marbled seeds.',
+      },
+    ],
+    paragraphs: [
+      'Rising like tall cathedral tapers across early-summer meadows and cottage borders, bigleaf lupine carries dozens of hooded indigo-and-lilac blossoms stacked cleanly up a single spire. Its Latin name comes from lupus, the wolf, echoing an old farmer’s suspicion that its deep taproots devoured the richness of the soil—though botanists later discovered the very opposite: root nodules packed with friendly bacteria quietly enrich lean earth with nitrogen while wheels of palmate leaves fan open to catch June rain.',
+      'In nineteenth-century floral dictionaries, that paradoxical vitality—flourishing boldly where poorer ground seemed barren—made lupine the emblem of imagination and voracious spirit. Offered to a dreamer, painter, or traveler setting out, a spire of lupine praised a mind hungry for wide horizons and bright with invention.',
+    ],
+    epigraph: '“It paints a whole hillside with its blue, making such a field (if not meadow) as Proserpine might have wandered in. Its leaf was made to be covered with dew-drops.”',
+    epigraphSource: 'Henry David Thoreau, Journal',
+  },
+  {
+    id: 'lily',
+    plate: 'PLATE LIX',
     name: 'Madonna Lily',
     latin: 'Lilium candidum',
     family: 'Liliaceae',
@@ -2229,7 +2267,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'peony',
-    plate: 'PLATE LIX',
+    plate: 'PLATE LX',
     name: 'Peony',
     latin: 'Paeonia lactiflora',
     family: 'Paeoniaceae',
@@ -2267,7 +2305,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'heather',
-    plate: 'PLATE LX',
+    plate: 'PLATE LXI',
     name: 'Purple Heather',
     latin: 'Calluna vulgaris',
     family: 'Ericaceae',
@@ -2305,7 +2343,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'hyacinth',
-    plate: 'PLATE LXI',
+    plate: 'PLATE LXII',
     name: 'Purple Hyacinth',
     latin: 'Hyacinthus orientalis',
     family: 'Asparagaceae',
@@ -2343,7 +2381,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'clover',
-    plate: 'PLATE LXII',
+    plate: 'PLATE LXIII',
     name: 'Red Clover',
     latin: 'Trifolium pratense',
     family: 'Fabaceae',
@@ -2381,7 +2419,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'rosemary',
-    plate: 'PLATE LXIII',
+    plate: 'PLATE LXIV',
     name: 'Rosemary',
     latin: 'Salvia rosmarinus',
     family: 'Lamiaceae',
@@ -2419,7 +2457,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'crocus',
-    plate: 'PLATE LXIV',
+    plate: 'PLATE LXV',
     name: 'Saffron Crocus',
     latin: 'Crocus sativus',
     family: 'Iridaceae',
@@ -2457,7 +2495,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'geranium',
-    plate: 'PLATE LXV',
+    plate: 'PLATE LXVI',
     name: 'Scarlet Geranium',
     latin: 'Pelargonium zonale',
     family: 'Geraniaceae',
@@ -2495,7 +2533,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'fritillary',
-    plate: 'PLATE LXVI',
+    plate: 'PLATE LXVII',
     name: "Snake's Head Fritillary",
     latin: 'Fritillaria meleagris',
     family: 'Liliaceae',
@@ -2533,7 +2571,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'basil',
-    plate: 'PLATE LXVII',
+    plate: 'PLATE LXVIII',
     name: 'Sweet Basil',
     latin: 'Ocimum basilicum',
     family: 'Lamiaceae',
@@ -2571,7 +2609,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'jasmine',
-    plate: 'PLATE LXVIII',
+    plate: 'PLATE LXIX',
     name: 'White Jasmine',
     latin: 'Jasminum officinale',
     family: 'Oleaceae',
