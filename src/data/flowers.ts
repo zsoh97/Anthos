@@ -2722,8 +2722,46 @@ export const FLOWERS: Flower[] = [
     epigraphSource: 'Classical garden verse',
   },
   {
-    id: 'heather',
+    id: 'periwinkle',
     plate: 'PLATE LXXII',
+    name: 'Periwinkle',
+    latin: 'Vinca minor',
+    family: 'Apocynaceae',
+    season: 'Spring',
+    meaning: 'Tender Recollection · Friendship',
+    sentiments: ['Recollection', 'Memory', 'Friendship', 'Early love', 'Constancy'],
+    accent: '#5B64A6',
+    image: '/plates/periwinkle.jpg',
+    pins: [
+      {
+        x: 43,
+        y: 42,
+        label: 'Pinwheel corolla & white eye',
+        note: 'Five obliquely slanted lavender-blue petals turn like a miniature windmill around a neat pentagonal white throat.',
+      },
+      {
+        x: 43,
+        y: 55,
+        label: 'Glossy opposite oval leaves',
+        note: 'Leathery, evergreen dark-green leaves grow in neat pairs along slender trailing stems, holding their sheen beneath winter frost.',
+      },
+      {
+        x: 78,
+        y: 77,
+        label: 'Opened corolla tube study',
+        note: 'Dissection reveals five slender stamens arching inward around the central style inside the split lavender throat.',
+      },
+    ],
+    paragraphs: [
+      'Known along mossy woodland banks as lesser periwinkle, Vinca minor takes its Latin root from vincire—“to bind”—in tribute to the pliant evergreen runners that weave shaded earth beneath glossy opposite leaves. Every spring, spiraled buds untwist into crisp five-petaled pinwheels of cool lavender-blue framed around a pentagonal white eye, lending their own name to the soft blue pigment itself.',
+      'In nineteenth-century floral dictionaries, a sprig of periwinkle spoke of tender recollection, steadfast friendship, and the quiet return of early love. Ever since Jean-Jacques Rousseau recounted weeping with sudden joy upon spying a blue periwinkle blooming on a hillside thirty years after a shared walk, the little star became Europe’s beloved emblem of memory kept alive.',
+    ],
+    epigraph: '“Through primrose tufts, in that green bower, / The periwinkle trailed its wreaths; / And ’tis my faith that every flower / Enjoys the air it breathes.”',
+    epigraphSource: 'William Wordsworth, Lines Written in Early Spring',
+  },
+  {
+    id: 'heather',
+    plate: 'PLATE LXXIII',
     name: 'Purple Heather',
     latin: 'Calluna vulgaris',
     family: 'Ericaceae',
@@ -2761,7 +2799,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'hyacinth',
-    plate: 'PLATE LXXIII',
+    plate: 'PLATE LXXIV',
     name: 'Purple Hyacinth',
     latin: 'Hyacinthus orientalis',
     family: 'Asparagaceae',
@@ -2799,7 +2837,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'clover',
-    plate: 'PLATE LXXIV',
+    plate: 'PLATE LXXV',
     name: 'Red Clover',
     latin: 'Trifolium pratense',
     family: 'Fabaceae',
@@ -2837,7 +2875,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'rosemary',
-    plate: 'PLATE LXXV',
+    plate: 'PLATE LXXVI',
     name: 'Rosemary',
     latin: 'Salvia rosmarinus',
     family: 'Lamiaceae',
@@ -2875,7 +2913,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'lotus',
-    plate: 'PLATE LXXVI',
+    plate: 'PLATE LXXVII',
     name: 'Sacred Lotus',
     latin: 'Nelumbo nucifera',
     family: 'Nelumbonaceae',
@@ -2913,7 +2951,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'crocus',
-    plate: 'PLATE LXXVII',
+    plate: 'PLATE LXXVIII',
     name: 'Saffron Crocus',
     latin: 'Crocus sativus',
     family: 'Iridaceae',
@@ -2951,7 +2989,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'geranium',
-    plate: 'PLATE LXXVIII',
+    plate: 'PLATE LXXIX',
     name: 'Scarlet Geranium',
     latin: 'Pelargonium zonale',
     family: 'Geraniaceae',
@@ -2989,7 +3027,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'mimosa',
-    plate: 'PLATE LXXIX',
+    plate: 'PLATE LXXX',
     name: 'Sensitive Plant',
     latin: 'Mimosa pudica',
     family: 'Fabaceae',
@@ -3027,7 +3065,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'fritillary',
-    plate: 'PLATE LXXX',
+    plate: 'PLATE LXXXI',
     name: "Snake's Head Fritillary",
     latin: 'Fritillaria meleagris',
     family: 'Liliaceae',
@@ -3065,7 +3103,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'basil',
-    plate: 'PLATE LXXXI',
+    plate: 'PLATE LXXXII',
     name: 'Sweet Basil',
     latin: 'Ocimum basilicum',
     family: 'Lamiaceae',
@@ -3103,7 +3141,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'jasmine',
-    plate: 'PLATE LXXXII',
+    plate: 'PLATE LXXXIII',
     name: 'White Jasmine',
     latin: 'Jasminum officinale',
     family: 'Oleaceae',
