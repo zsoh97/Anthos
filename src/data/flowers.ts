@@ -1240,8 +1240,46 @@ export const FLOWERS: Flower[] = [
     epigraphSource: 'Nineteenth-century botanical conservatory note',
   },
   {
-    id: 'dandelion',
+    id: 'rose',
     plate: 'PLATE XXXIII',
+    name: 'Damask Rose',
+    latin: 'Rosa damascena',
+    family: 'Rosaceae',
+    season: 'Early Summer',
+    meaning: 'Freshness · Deepest Love',
+    sentiments: ['Love', 'Romance', 'Beauty', 'Devotion', 'Passion', 'Freshness'],
+    accent: '#A8334E',
+    image: '/plates/rose.jpg',
+    pins: [
+      {
+        x: 59,
+        y: 38,
+        label: 'Quartered dusty-pink blossom',
+        note: 'Scores of velvety rose-pink petals curl inward in dense, fragrant quarters warmed with subtle apricot at the heart.',
+      },
+      {
+        x: 39,
+        y: 62,
+        label: 'Prickled stem & five-leaflet spray',
+        note: 'Curved thorns arm the arching green shoot beside crisp, finely toothed compound leaves of five oval leaflets.',
+      },
+      {
+        x: 64,
+        y: 82,
+        label: 'Ovoid rosehip & seed study',
+        note: 'Lower-right dissection pairs a plump crimson-orange rosehip with its halved seed chamber, single petal, and slender stamens.',
+      },
+    ],
+    paragraphs: [
+      'Carried westward from Syrian gardens along ancient trade and crusader routes—and prized for centuries by Persian distillers for rosewater and attar—Rosa damascena remains the quintessential heirloom rose of perfumery and verse. Unlike stiff modern hybrids, its generous dusty-pink blooms fold loosely into fragrant quarters that open all at once in early summer, scattering petals heavy with honey and spice across garden gravel.',
+      'In nineteenth-century floral dictionaries, the damask rose stood above every rival as the emblem of freshness and deepest love. Painted by Pierre-Joseph Redouté in Empress Joséphine’s Malmaison borders, a single cut stem spoke with classical assurance of devotion that asks for no embellishment.',
+    ],
+    epigraph: '“The rose looks fair, but fairer we it deem / For that sweet odor which doth in it live.”',
+    epigraphSource: 'William Shakespeare, Sonnet 54',
+  },
+  {
+    id: 'dandelion',
+    plate: 'PLATE XXXIV',
     name: 'Dandelion',
     latin: 'Taraxacum officinale',
     family: 'Asteraceae',
@@ -1279,7 +1317,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'delphinium',
-    plate: 'PLATE XXXIV',
+    plate: 'PLATE XXXV',
     name: 'Delphinium',
     latin: 'Delphinium elatum',
     family: 'Ranunculaceae',
@@ -1317,7 +1355,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'edelweiss',
-    plate: 'PLATE XXXV',
+    plate: 'PLATE XXXVI',
     name: 'Edelweiss',
     latin: 'Leontopodium nivale',
     family: 'Asteraceae',
@@ -1355,7 +1393,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'elderflower',
-    plate: 'PLATE XXXVI',
+    plate: 'PLATE XXXVII',
     name: 'Elderflower',
     latin: 'Sambucus nigra',
     family: 'Viburnaceae',
@@ -1393,7 +1431,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'bluebell',
-    plate: 'PLATE XXXVII',
+    plate: 'PLATE XXXVIII',
     name: 'English Bluebell',
     latin: 'Hyacinthoides non-scripta',
     family: 'Asparagaceae',
@@ -1431,7 +1469,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'poppy',
-    plate: 'PLATE XXXVIII',
+    plate: 'PLATE XXXIX',
     name: 'Field Poppy',
     latin: 'Papaver rhoeas',
     family: 'Papaveraceae',
@@ -1469,7 +1507,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'forget-me-not',
-    plate: 'PLATE XXXIX',
+    plate: 'PLATE XL',
     name: 'Forget-me-not',
     latin: 'Myosotis sylvatica',
     family: 'Boraginaceae',
@@ -1507,7 +1545,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'foxglove',
-    plate: 'PLATE XL',
+    plate: 'PLATE XLI',
     name: 'Foxglove',
     latin: 'Digitalis purpurea',
     family: 'Plantaginaceae',
@@ -1545,7 +1583,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'freesia',
-    plate: 'PLATE XLI',
+    plate: 'PLATE XLII',
     name: 'Freesia',
     latin: 'Freesia refracta',
     family: 'Iridaceae',
@@ -1583,7 +1621,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'marigold',
-    plate: 'PLATE XLII',
+    plate: 'PLATE XLIII',
     name: 'French Marigold',
     latin: 'Tagetes patula',
     family: 'Asteraceae',
@@ -1621,7 +1659,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'fuchsia',
-    plate: 'PLATE XLIII',
+    plate: 'PLATE XLIV',
     name: 'Fuchsia',
     latin: 'Fuchsia magellanica',
     family: 'Onagraceae',
@@ -1658,8 +1696,46 @@ export const FLOWERS: Flower[] = [
     epigraphSource: 'Nineteenth-century conservatory lore',
   },
   {
+    id: 'phlox',
+    plate: 'PLATE XLV',
+    name: 'Garden Phlox',
+    latin: 'Phlox paniculata',
+    family: 'Polemoniaceae',
+    season: 'Summer',
+    meaning: 'Unanimity · Sweet Agreement',
+    sentiments: ['Harmony', 'Agreement', 'Unity', 'Partnership', 'Unanimity'],
+    accent: '#A8568C',
+    image: '/plates/phlox.jpg',
+    pins: [
+      {
+        x: 49,
+        y: 25,
+        label: 'Rose-lilac panicle & magenta eye',
+        note: 'Dozens of five-petaled fragrant pinwheel florets crowd into a generous dome, each centered with a deep magenta star.',
+      },
+      {
+        x: 37,
+        y: 61,
+        label: 'Opposite lance-shaped leaves',
+        note: 'Smooth, pointed oval-lance leaves sit in neat perpendicular pairs up the stiff green summer stem.',
+      },
+      {
+        x: 79,
+        y: 82,
+        label: 'Split corolla tube & calyx study',
+        note: 'Dissection lays open the slender lilac floral tube to show stamens staggered at different heights beside the ribbed green calyx.',
+      },
+    ],
+    paragraphs: [
+      'Native to moist woodland edges and riverbanks across eastern North America, tall summer phlox takes its Greek name from the word for “flame”—bestowed by Linnaeus upon wild species whose rose-magenta panicles glowed in July clearings. Introduced to European borders in the eighteenth century, its sturdy stems and sweet evening fragrance made it indispensable to cottage gardens, where each floret unfurls from a neat spiral bud into a flat five-lobed wheel.',
+      'Because scores of slender florets press shoulder to shoulder into a single harmonious dome, Victorian floral writers read garden phlox as the emblem of unanimity and sweet agreement. Offered between partners, siblings, or reconciling friends, a plume of phlox proposed walking onward of one mind.',
+    ],
+    epigraph: '“The path runs straight between the flowering rows, / A moonlit path, hemmed in by beds of bloom, / Where phlox and marigolds dispute for room.”',
+    epigraphSource: 'Amy Lowell, The Fruit Garden Path',
+  },
+  {
     id: 'gardenia',
-    plate: 'PLATE XLIV',
+    plate: 'PLATE XLVI',
     name: 'Gardenia',
     latin: 'Gardenia jasminoides',
     family: 'Rubiaceae',
@@ -1697,7 +1773,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'gladiolus',
-    plate: 'PLATE XLV',
+    plate: 'PLATE XLVII',
     name: 'Gladiolus',
     latin: 'Gladiolus communis',
     family: 'Iridaceae',
@@ -1735,7 +1811,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'hawthorn',
-    plate: 'PLATE XLVI',
+    plate: 'PLATE XLVIII',
     name: 'Hawthorn',
     latin: 'Crataegus monogyna',
     family: 'Rosaceae',
@@ -1773,7 +1849,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'hazel',
-    plate: 'PLATE XLVII',
+    plate: 'PLATE XLIX',
     name: 'Hazel',
     latin: 'Corylus avellana',
     family: 'Betulaceae',
@@ -1811,7 +1887,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'hibiscus',
-    plate: 'PLATE XLVIII',
+    plate: 'PLATE L',
     name: 'Hibiscus',
     latin: 'Hibiscus rosa-sinensis',
     family: 'Malvaceae',
@@ -1849,7 +1925,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'hollyhock',
-    plate: 'PLATE XLIX',
+    plate: 'PLATE LI',
     name: 'Hollyhock',
     latin: 'Alcea rosea',
     family: 'Malvaceae',
@@ -1887,7 +1963,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'honeysuckle',
-    plate: 'PLATE L',
+    plate: 'PLATE LII',
     name: 'Honeysuckle',
     latin: 'Lonicera periclymenum',
     family: 'Caprifoliaceae',
@@ -1925,7 +2001,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'hydrangea',
-    plate: 'PLATE LI',
+    plate: 'PLATE LIII',
     name: 'Hydrangea',
     latin: 'Hydrangea macrophylla',
     family: 'Hydrangeaceae',
@@ -1963,7 +2039,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'iris',
-    plate: 'PLATE LII',
+    plate: 'PLATE LIV',
     name: 'Iris',
     latin: 'Iris germanica',
     family: 'Iridaceae',
@@ -2001,7 +2077,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'jonquil',
-    plate: 'PLATE LIII',
+    plate: 'PLATE LV',
     name: 'Jonquil',
     latin: 'Narcissus jonquilla',
     family: 'Amaryllidaceae',
@@ -2039,7 +2115,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'lady-slipper',
-    plate: 'PLATE LIV',
+    plate: 'PLATE LVI',
     name: "Lady's Slipper Orchid",
     latin: 'Cypripedium calceolus',
     family: 'Orchidaceae',
@@ -2077,7 +2153,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'larkspur',
-    plate: 'PLATE LV',
+    plate: 'PLATE LVII',
     name: 'Larkspur',
     latin: 'Consolida ajacis',
     family: 'Ranunculaceae',
@@ -2115,7 +2191,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'lavender',
-    plate: 'PLATE LVI',
+    plate: 'PLATE LVIII',
     name: 'Lavender',
     latin: 'Lavandula angustifolia',
     family: 'Lamiaceae',
@@ -2153,7 +2229,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'hellebore',
-    plate: 'PLATE LVII',
+    plate: 'PLATE LIX',
     name: 'Lenten Rose',
     latin: 'Helleborus orientalis',
     family: 'Ranunculaceae',
@@ -2191,7 +2267,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'lily-of-the-valley',
-    plate: 'PLATE LVIII',
+    plate: 'PLATE LX',
     name: 'Lily of the Valley',
     latin: 'Convallaria majalis',
     family: 'Asparagaceae',
@@ -2229,7 +2305,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'nigella',
-    plate: 'PLATE LIX',
+    plate: 'PLATE LXI',
     name: 'Love-in-a-Mist',
     latin: 'Nigella damascena',
     family: 'Ranunculaceae',
@@ -2267,7 +2343,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'lupine',
-    plate: 'PLATE LX',
+    plate: 'PLATE LXII',
     name: 'Lupine',
     latin: 'Lupinus polyphyllus',
     family: 'Fabaceae',
@@ -2305,7 +2381,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'lily',
-    plate: 'PLATE LXI',
+    plate: 'PLATE LXIII',
     name: 'Madonna Lily',
     latin: 'Lilium candidum',
     family: 'Liliaceae',
@@ -2343,7 +2419,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'magnolia',
-    plate: 'PLATE LXII',
+    plate: 'PLATE LXIV',
     name: 'Magnolia',
     latin: 'Magnolia grandiflora',
     family: 'Magnoliaceae',
@@ -2381,7 +2457,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'meadowsweet',
-    plate: 'PLATE LXIII',
+    plate: 'PLATE LXV',
     name: 'Meadowsweet',
     latin: 'Filipendula ulmaria',
     family: 'Rosaceae',
@@ -2419,7 +2495,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'morning-glory',
-    plate: 'PLATE LXIV',
+    plate: 'PLATE LXVI',
     name: 'Morning Glory',
     latin: 'Ipomoea purpurea',
     family: 'Convolvulaceae',
@@ -2457,7 +2533,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'orchid',
-    plate: 'PLATE LXV',
+    plate: 'PLATE LXVII',
     name: 'Moth Orchid',
     latin: 'Phalaenopsis amabilis',
     family: 'Orchidaceae',
@@ -2495,7 +2571,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'myrtle',
-    plate: 'PLATE LXVI',
+    plate: 'PLATE LXVIII',
     name: 'Myrtle',
     latin: 'Myrtus communis',
     family: 'Myrtaceae',
@@ -2533,7 +2609,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'nasturtium',
-    plate: 'PLATE LXVII',
+    plate: 'PLATE LXIX',
     name: 'Nasturtium',
     latin: 'Tropaeolum majus',
     family: 'Tropaeolaceae',
@@ -2571,7 +2647,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'oleander',
-    plate: 'PLATE LXVIII',
+    plate: 'PLATE LXX',
     name: 'Oleander',
     latin: 'Nerium oleander',
     family: 'Apocynaceae',
@@ -2609,7 +2685,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'orange-blossom',
-    plate: 'PLATE LXIX',
+    plate: 'PLATE LXXI',
     name: 'Orange Blossom',
     latin: 'Citrus sinensis',
     family: 'Rutaceae',
@@ -2647,7 +2723,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'pansy',
-    plate: 'PLATE LXX',
+    plate: 'PLATE LXXII',
     name: 'Pansy',
     latin: 'Viola tricolor',
     family: 'Violaceae',
@@ -2684,8 +2760,46 @@ export const FLOWERS: Flower[] = [
     epigraphSource: 'William Shakespeare, Hamlet',
   },
   {
+    id: 'passionflower',
+    plate: 'PLATE LXXIII',
+    name: 'Passionflower',
+    latin: 'Passiflora caerulea',
+    family: 'Passifloraceae',
+    season: 'Summer',
+    meaning: 'Faith · Devotion',
+    sentiments: ['Faith', 'Devotion', 'Wonder', 'Sacred love', 'Reverence'],
+    accent: '#495B9E',
+    image: '/plates/passionflower.jpg',
+    pins: [
+      {
+        x: 54,
+        y: 47,
+        label: 'Banded corona & central column',
+        note: 'Rings of cobalt-blue, ivory, and deep purple filaments surround an elevated column of five golden-green stamens and three dark stigmas.',
+      },
+      {
+        x: 18,
+        y: 49,
+        label: 'Coiled tendrils & five-lobed leaves',
+        note: 'Spring-like climbing tendrils curl gracefully beside deeply cleft five-fingered evergreen leaves and ridged buds.',
+      },
+      {
+        x: 76,
+        y: 80,
+        label: 'Column & corona dissection',
+        note: 'Lower-right study isolates a banded filament alongside a sectioned central floral column, anther, and slender style.',
+      },
+    ],
+    paragraphs: [
+      'When Spanish Jesuit missionaries first encountered this vigorous South American vine in the early seventeenth century, they read the strange geometry of its bloom as an architectural catechism—ten ivory sepals and petals, a dense halo of seventy-two banded filaments, five spreading anthers, and three nail-dark stigmas poised on a central spire. Botanists marveled less mystically yet no less deeply at a flower built so precisely to dust visiting bumblebees and hummingbirds.',
+      'Trained across Victorian glasshouse rafters in cool blue and ivory, passionflower came to signify steadfast faith, quiet wonder, and sacred devotion. Even a single cut blossom resting in water held the stillness of an illuminated clockwork.',
+    ],
+    epigraph: '“There has fallen a splendid tear / From the passion-flower at the gate.”',
+    epigraphSource: 'Alfred, Lord Tennyson, Maud',
+  },
+  {
     id: 'peony',
-    plate: 'PLATE LXXI',
+    plate: 'PLATE LXXIV',
     name: 'Peony',
     latin: 'Paeonia lactiflora',
     family: 'Paeoniaceae',
@@ -2723,7 +2837,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'periwinkle',
-    plate: 'PLATE LXXII',
+    plate: 'PLATE LXXV',
     name: 'Periwinkle',
     latin: 'Vinca minor',
     family: 'Apocynaceae',
@@ -2760,8 +2874,46 @@ export const FLOWERS: Flower[] = [
     epigraphSource: 'William Wordsworth, Lines Written in Early Spring',
   },
   {
+    id: 'petunia',
+    plate: 'PLATE LXXVI',
+    name: 'Petunia',
+    latin: 'Petunia axillaris',
+    family: 'Solanaceae',
+    season: 'Summer',
+    meaning: 'Soothing Presence · Resentment',
+    sentiments: ['Soothing presence', 'Comfort', 'Anger', 'Resentment', 'Calm'],
+    accent: '#8A3B75',
+    image: '/plates/petunia.jpg',
+    pins: [
+      {
+        x: 68,
+        y: 43,
+        label: 'Velvety plum-violet trumpet',
+        note: 'Five fused lobes flare into a wide, softly scalloped bell marked with darker plum veins radiating from the throat.',
+      },
+      {
+        x: 41,
+        y: 76,
+        label: 'Pubescent oval leaves',
+        note: 'Softly hairy, slightly resinous bright-green leaves clasp the branching stem below pleated tubular flower buds.',
+      },
+      {
+        x: 74,
+        y: 74,
+        label: 'Split corolla & calyx study',
+        note: 'Dissection opens the funnel tube to reveal five slender stamens of unequal length beside the five-pointed green star calyx and seed capsule.',
+      },
+    ],
+    paragraphs: [
+      'Collected along the banks of the Río de la Plata in the early nineteenth century and named from petun—the Guarani word for tobacco, its close botanical cousin in the nightshade family—the garden petunia quickly conquered European summer urns and window boxes. Hybridists crossed fragrant white-trumpeted species with violet-flowered relatives to coax out wide, velvety bells whose dusk scent deepened toward nightfall.',
+      'Curiously, Victorian flower dictionaries assigned the petunia two opposing messages depending upon the spirit of the sender: either “Your presence soothes me” in moments of quiet relief, or veiled resentment and anger when offered with sharp formality.',
+    ],
+    epigraph: '“Wafting upon the oblivious air, / Exquisite odour — the incense of prayer.”',
+    epigraphSource: 'Louisa Lawson, The Petunia',
+  },
+  {
     id: 'heather',
-    plate: 'PLATE LXXIII',
+    plate: 'PLATE LXXVII',
     name: 'Purple Heather',
     latin: 'Calluna vulgaris',
     family: 'Ericaceae',
@@ -2799,7 +2951,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'hyacinth',
-    plate: 'PLATE LXXIV',
+    plate: 'PLATE LXXVIII',
     name: 'Purple Hyacinth',
     latin: 'Hyacinthus orientalis',
     family: 'Asparagaceae',
@@ -2837,7 +2989,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'clover',
-    plate: 'PLATE LXXV',
+    plate: 'PLATE LXXIX',
     name: 'Red Clover',
     latin: 'Trifolium pratense',
     family: 'Fabaceae',
@@ -2875,7 +3027,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'rosemary',
-    plate: 'PLATE LXXVI',
+    plate: 'PLATE LXXX',
     name: 'Rosemary',
     latin: 'Salvia rosmarinus',
     family: 'Lamiaceae',
@@ -2913,7 +3065,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'lotus',
-    plate: 'PLATE LXXVII',
+    plate: 'PLATE LXXXI',
     name: 'Sacred Lotus',
     latin: 'Nelumbo nucifera',
     family: 'Nelumbonaceae',
@@ -2951,7 +3103,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'crocus',
-    plate: 'PLATE LXXVIII',
+    plate: 'PLATE LXXXII',
     name: 'Saffron Crocus',
     latin: 'Crocus sativus',
     family: 'Iridaceae',
@@ -2989,7 +3141,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'geranium',
-    plate: 'PLATE LXXIX',
+    plate: 'PLATE LXXXIII',
     name: 'Scarlet Geranium',
     latin: 'Pelargonium zonale',
     family: 'Geraniaceae',
@@ -3027,7 +3179,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'mimosa',
-    plate: 'PLATE LXXX',
+    plate: 'PLATE LXXXIV',
     name: 'Sensitive Plant',
     latin: 'Mimosa pudica',
     family: 'Fabaceae',
@@ -3065,7 +3217,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'fritillary',
-    plate: 'PLATE LXXXI',
+    plate: 'PLATE LXXXV',
     name: "Snake's Head Fritillary",
     latin: 'Fritillaria meleagris',
     family: 'Liliaceae',
@@ -3103,7 +3255,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'basil',
-    plate: 'PLATE LXXXII',
+    plate: 'PLATE LXXXVI',
     name: 'Sweet Basil',
     latin: 'Ocimum basilicum',
     family: 'Lamiaceae',
@@ -3141,7 +3293,7 @@ export const FLOWERS: Flower[] = [
   },
   {
     id: 'jasmine',
-    plate: 'PLATE LXXXIII',
+    plate: 'PLATE LXXXVII',
     name: 'White Jasmine',
     latin: 'Jasminum officinale',
     family: 'Oleaceae',
