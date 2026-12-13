@@ -222,7 +222,7 @@ export const VESSELS: VesselOption[] = [
 ];
 
 /**
- * 22 commonly marketed florist & flower-market cut flowers present in Anthos.
+ * 28 commonly marketed florist & flower-market cut flowers present in Anthos.
  */
 export const MARKET_FLORIST_PROFILES: FloristProfile[] = [
   {
@@ -865,6 +865,180 @@ export const MARKET_FLORIST_PROFILES: FloristProfile[] = [
     idealStems: '5–8 sprigs',
     heightRatio: 1.35,
     motif: 'branch',
+    marketSeasons: ['year-round'],
+  },
+  {
+    flowerId: 'eucalyptus',
+    role: 'branch',
+    availability: 'Year-round staple',
+    stemClass: 'woody',
+    vaseLife: '14–21 days (dries cleanly)',
+    vaseLifeDays: [14, 21],
+    waterDepth: 'medium',
+    waterNote: '4–5 in cool water; strip lower coin leaves cleanly',
+    colorHue: null,
+    colorFamily: 'Silver-Sage Neutral',
+    tonalValue: 'mid',
+    isNeutral: true,
+    swatchHex: '#739188',
+    styleWorld: 'garden',
+    transitRating: 'sturdy',
+    giftNote:
+      'The ultimate hand-tied gift backbone—fragrant, unbruisable silver-green foliage that cushions soft blooms and dries as a lasting keepsake.',
+    buyingTip:
+      'Choose pliable stems with powdery silver-blue rounded leaves and crisp camphor aroma; avoid brittle, blackened tips.',
+    conditioningTip:
+      'Strip all lower leaves that would sit below the rim, cut woody stems at 45°, and split thick bases ½ inch.',
+    placementNote:
+      'Crisscross eucalyptus first to form a breathable branch lattice that supports focals without foam.',
+    idealStems: '4–6 branches',
+    heightRatio: 1.58,
+    motif: 'branch',
+    marketSeasons: ['year-round'],
+  },
+  {
+    flowerId: 'agapanthus',
+    role: 'line',
+    availability: 'Seasonal market favorite',
+    stemClass: 'bulbous',
+    vaseLife: '7–12 days',
+    vaseLifeDays: [7, 12],
+    waterDepth: 'shallow',
+    waterNote: '2–3 in cold water; fleshy stalks soften in deep vases',
+    colorHue: 224,
+    colorFamily: 'Periwinkle Blue',
+    tonalValue: 'mid',
+    isNeutral: false,
+    swatchHex: '#6A83BA',
+    styleWorld: 'architectural',
+    transitRating: 'sturdy',
+    giftNote:
+      'Remarkably resilient summer traveler when picked with half-open blue florets—adds cool sky-blue lift to warm seasonal palettes.',
+    buyingTip:
+      'Look for umbels with 30–50% open trumpets and plump blue buds ready to follow.',
+    conditioningTip:
+      'Trim ½ inch straight across and keep in shallow cold water; pinch spent florets cleanly as the globe matures.',
+    placementNote:
+      'Float tall blue spheres above rounded garden focals to establish clear vertical air.',
+    idealStems: '3–5 stems',
+    heightRatio: 1.76,
+    motif: 'dome',
+    marketSeasons: ['summer'],
+  },
+  {
+    flowerId: 'alstroemeria',
+    role: 'focal',
+    availability: 'Year-round staple',
+    stemClass: 'herbaceous',
+    vaseLife: '10–14 days',
+    vaseLifeDays: [10, 14],
+    waterDepth: 'medium',
+    waterNote: '4 in cool water; remove yellowing lower leaves every few days',
+    colorHue: 22,
+    colorFamily: 'Apricot Coral',
+    tonalValue: 'mid',
+    isNeutral: false,
+    swatchHex: '#D9804E',
+    styleWorld: 'garden',
+    transitRating: 'sturdy',
+    giftNote:
+      'One of the longest-lasting budget-friendly market staples—buy tight colored buds and they will bloom continuously for nearly two weeks.',
+    buyingTip:
+      'Pick stems with mostly closed, plump coral buds rather than fully splayed blooms.',
+    conditioningTip:
+      'Strip the bottom half of the twisted leaves cleanly and cut at 45°; refresh water every 3 days.',
+    placementNote:
+      'Cluster 5–7 stems together in the mid-tier so their warm streaked throats read as a rich tonal drift.',
+    idealStems: '5–7 stems',
+    heightRatio: 1.34,
+    motif: 'cup',
+    marketSeasons: ['year-round'],
+  },
+  {
+    flowerId: 'anthurium',
+    role: 'focal',
+    availability: 'Year-round staple',
+    stemClass: 'herbaceous',
+    vaseLife: '14–21 days',
+    vaseLifeDays: [14, 21],
+    waterDepth: 'medium',
+    waterNote: '4 in tepid water; mist glossy spathes lightly',
+    colorHue: 3,
+    colorFamily: 'Lacquered Scarlet',
+    tonalValue: 'deep',
+    isNeutral: false,
+    swatchHex: '#B83330',
+    styleWorld: 'tropical',
+    transitRating: 'sturdy',
+    giftNote:
+      'Exceptional longevity (up to 3 weeks) and modern graphic charm—tuck tissue between glossy hearts during transit so edges do not scuff.',
+    buyingTip:
+      'Choose unblemished, waxy hearts with bright creamy spadices showing no browning at the tip.',
+    conditioningTip:
+      'Trim ½ inch cleanly every 4–5 days and keep out of cold drafts—anthuriums prefer room temperature.',
+    placementNote:
+      'Angle 2–3 hearts at staggered heights in a tall cylinder or low kenzan so each sculptural silhouette reads cleanly.',
+    idealStems: '2–5 stems',
+    heightRatio: 1.52,
+    motif: 'star',
+    marketSeasons: ['year-round'],
+  },
+  {
+    flowerId: 'astilbe',
+    role: 'filler',
+    availability: 'Seasonal market favorite',
+    stemClass: 'woody',
+    vaseLife: '5–7 days',
+    vaseLifeDays: [5, 7],
+    waterDepth: 'deep',
+    waterNote: '5–6 in cool water; notoriously thirsty plumes',
+    colorHue: 344,
+    colorFamily: 'Dusty Blush',
+    tonalValue: 'light',
+    isNeutral: false,
+    swatchHex: '#CE7E8E',
+    styleWorld: 'garden',
+    transitRating: 'delicate',
+    giftNote:
+      'Feathery plumes droop rapidly if dry—always wrap stems in a generously wet paper towel for gift transport.',
+    buyingTip:
+      'Buy plumes that are 50–70% open with soft color at the tip, never crispy or browning.',
+    conditioningTip:
+      'Cut woody stems at 45° and drink deeply in cool water for 4 hours before arranging.',
+    placementNote:
+      'Tuck feathery spires along the outer perimeter to soften rounded peonies or garden roses.',
+    idealStems: '5–7 stems',
+    heightRatio: 1.48,
+    motif: 'spike',
+    marketSeasons: ['spring', 'summer'],
+  },
+  {
+    flowerId: 'craspedia',
+    role: 'filler',
+    availability: 'Year-round staple',
+    stemClass: 'herbaceous',
+    vaseLife: '14+ days (dries indefinitely)',
+    vaseLifeDays: [14, 21],
+    waterDepth: 'shallow',
+    waterNote: '2 in cool water—or display completely dry',
+    colorHue: 46,
+    colorFamily: 'Mustard Gold',
+    tonalValue: 'light',
+    isNeutral: false,
+    swatchHex: '#D1A424',
+    styleWorld: 'architectural',
+    transitRating: 'sturdy',
+    giftNote:
+      'Indestructible graphic accent that travels anywhere without bruising and keeps its sunny mustard-gold spheres for months dry.',
+    buyingTip:
+      'Choose tight, bright golden globes atop straight, unbent silvery stalks.',
+    conditioningTip:
+      'Keep in very shallow water (just 2 inches) so stems stay firm, or dry upright in an empty vase.',
+    placementNote:
+      'Cluster in odd groups of 3 or 5 bobbing 1–2 inches above the main dome for playful graphic punctuation.',
+    idealStems: '5–9 stems',
+    heightRatio: 1.56,
+    motif: 'dome',
     marketSeasons: ['year-round'],
   },
 ];
