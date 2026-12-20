@@ -1303,6 +1303,123 @@ export const MARKET_FLORIST_PROFILES: FloristProfile[] = [
     motif: 'cup',
     marketSeasons: ['autumn', 'winter', 'year-round'],
   },
+  {
+    flowerId: 'lisianthus',
+    role: 'focal',
+    availability: 'Year-round staple',
+    stemClass: 'herbaceous',
+    vaseLife: '10–14 days',
+    vaseLifeDays: [10, 14],
+    waterDepth: 'medium',
+    waterNote: '4 in cool water with flower food; refresh every 3 days',
+    colorHue: 280,
+    colorFamily: 'Dusty Lavender',
+    tonalValue: 'light',
+    isNeutral: false,
+    swatchHex: '#8A639E',
+    styleWorld: 'garden',
+    chemistry: 'ethylene-sensitive',
+    transitRating: 'sturdy',
+    giftNote:
+      'One of the longest-lasting romantic focal blooms in the florist trade—spiraled buds keep unfurling in the recipient’s vase for up to two weeks.',
+    buyingTip:
+      'Pick branching stems with 2–3 freshly opened ruffled blooms and plump, colored buds—avoid stems whose lowest flowers look papery.',
+    conditioningTip:
+      'Strip delicate clasping leaves below the waterline, trim at 45°, and keep away from ripening fruit bowls.',
+    placementNote:
+      'Nestle larger open blooms near the rim and let curving side shoots with twisted buds float slightly higher for rose-like softness.',
+    idealStems: '4–6 stems',
+    heightRatio: 1.38,
+    motif: 'cup',
+    marketSeasons: ['year-round'],
+  },
+  {
+    flowerId: 'lunaria',
+    role: 'filler',
+    availability: 'Seasonal market favorite',
+    stemClass: 'herbaceous',
+    vaseLife: '7–10 days fresh (indefinite dried)',
+    vaseLifeDays: [7, 14],
+    waterDepth: 'medium',
+    waterNote: '3–4 in cool water for blooming stems; display papery seed discs dry',
+    colorHue: null,
+    colorFamily: 'Pearlescent Silver',
+    tonalValue: 'light',
+    isNeutral: true,
+    swatchHex: '#D8D2C5',
+    styleWorld: 'meadow',
+    transitRating: 'sturdy',
+    giftNote:
+      'Silver-dollar seed branches shimmer like mother-of-pearl coins in autumn and winter bouquets—handle lightly so translucent membranes do not tear.',
+    buyingTip:
+      'For dried silver discs, choose clean parchment-pale branches already peeled of outer green husks with intact silvery septa.',
+    conditioningTip:
+      'Fresh spring flowering stems drink in cool water; dried silver-dollar stems need no water at all and can be wired or tucked straight into a finished grid.',
+    placementNote:
+      'Angle flat silvery medallions where side light catches their pearlescent sheen among deep burgundy or cream blooms.',
+    idealStems: '3–5 branches',
+    heightRatio: 1.62,
+    motif: 'cloud',
+    marketSeasons: ['spring', 'autumn', 'winter'],
+  },
+  {
+    flowerId: 'mock-orange',
+    role: 'branch',
+    availability: 'Seasonal market favorite',
+    stemClass: 'woody',
+    vaseLife: '5–7 days',
+    vaseLifeDays: [5, 7],
+    waterDepth: 'deep',
+    waterNote: '5–6 in cool water; woody spring boughs drink heavily',
+    colorHue: null,
+    colorFamily: 'Creamy Ivory',
+    tonalValue: 'light',
+    isNeutral: true,
+    swatchHex: '#F3EFE6',
+    styleWorld: 'garden',
+    transitRating: 'moderate',
+    giftNote:
+      'Fragrant arching spring boughs best gifted in a pitcher of water—their citrus perfume turns an entryway into a June garden.',
+    buyingTip:
+      'Choose branches where half the clustered blossoms are creamy-white open cups and half remain plump pale-green buds.',
+    conditioningTip:
+      'Strip lower leaves cleanly, cut woody ends at 45°, and split thick bases ½ inch vertically with sharp pruners.',
+    placementNote:
+      'Let 2–3 sweeping boughs establish an airy asymmetrical frame before tucking peonies or garden roses at the heart.',
+    idealStems: '2–4 branches',
+    heightRatio: 1.78,
+    motif: 'branch',
+    marketSeasons: ['spring'],
+  },
+  {
+    flowerId: 'muscari',
+    role: 'filler',
+    availability: 'Seasonal market favorite',
+    stemClass: 'bulbous',
+    vaseLife: '5–7 days',
+    vaseLifeDays: [5, 7],
+    waterDepth: 'shallow',
+    waterNote: '2–3 in cold water; short stems drink quickly',
+    colorHue: 224,
+    colorFamily: 'Cobalt Indigo',
+    tonalValue: 'mid',
+    isNeutral: false,
+    swatchHex: '#3B5299',
+    styleWorld: 'meadow',
+    transitRating: 'moderate',
+    giftNote:
+      'Sweetly scented miniature spring spires ideal for bud vases, bedside posies, and low compote bowls alongside anemones and daffodils.',
+    buyingTip:
+      'Select crisp, unbent scapes with bright cobalt-blue lower bells and tightly packed pale buds at the tip.',
+    conditioningTip:
+      'Trim cleanly straight across the pale stem base and stand in cold shallow water; keep out of direct sun.',
+    placementNote:
+      'Cluster 7–10 short stems tightly in a low compote or tuck them along the front collar so their white-rimmed bells stay visible.',
+    idealStems: '7–12 stems',
+    heightRatio: 1.24,
+    motif: 'spike',
+    marketSeasons: ['spring'],
+  },
 ];
 
 export const FLORIST_PROFILE_MAP: Record<string, FloristProfile> =
