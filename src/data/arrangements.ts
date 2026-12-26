@@ -1596,6 +1596,36 @@ export const MARKET_FLORIST_PROFILES: FloristProfile[] = [
     motif: 'branch',
     marketSeasons: ['spring'],
   },
+  {
+    flowerId: 'waxflower',
+    role: 'filler',
+    availability: 'Year-round staple',
+    stemClass: 'woody',
+    vaseLife: '10–14 days',
+    vaseLifeDays: [10, 14],
+    waterDepth: 'medium',
+    waterNote: '4 in cool fresh water; woody sprigs stay crisp up to two weeks',
+    colorHue: 334,
+    colorFamily: 'Blush Rose',
+    tonalValue: 'mid',
+    isNeutral: false,
+    swatchHex: '#B85C84',
+    styleWorld: 'garden',
+    chemistry: 'ethylene-sensitive',
+    transitRating: 'sturdy',
+    giftNote:
+      'One of the sturdiest, longest-lasting airy fillers in floristry—waxy blush blossoms and citrus-scented needle foliage frame focal roses without bruising in kraft paper.',
+    buyingTip:
+      'Look for supple woody sprays bearing bright green needle foliage, freshly opened waxy flowers, and plenty of plump pink buds rather than shedding petals.',
+    conditioningTip:
+      'Strip all fine needles from the lower third of the stem so none sit in the vase water, cut the woody base at 45°, and keep clear of ripening fruit.',
+    placementNote:
+      'Weave 3–5 branching sprigs through the vase collar and upper rim to create a starry, fragrant veil between heavier focal blooms.',
+    idealStems: '3–5 stems',
+    heightRatio: 1.48,
+    motif: 'cloud',
+    marketSeasons: ['winter', 'spring', 'year-round'],
+  },
 ];
 
 export const FLORIST_PROFILE_MAP: Record<string, FloristProfile> =

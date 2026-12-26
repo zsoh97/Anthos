@@ -5799,4 +5799,42 @@ export const FLOWERS: Flower[] = [
     epigraph: '“Love, in pity of the deed, / And her loving-luckless speed, / Turn’d her to this plant we call / Now the flower of the wall.”',
     epigraphSource: 'Robert Herrick, Hesperides (1648)',
   },
+  {
+    id: 'waxflower',
+    plate: 'PLATE CLIII',
+    name: 'Geraldton Waxflower',
+    latin: 'Chamelaucium uncinatum',
+    family: 'Myrtaceae',
+    season: 'Winter & Spring',
+    meaning: 'Lasting Love · Patience',
+    sentiments: ['Lasting love', 'Patience', 'Good fortune', 'Endurance', 'Devotion'],
+    accent: '#B85C84',
+    image: '/plates/waxflower.jpg',
+    pins: [
+      {
+        x: 60,
+        y: 40,
+        label: 'Waxy blossoms & plum nectar cups',
+        note: 'Five rounded blush-rose petals surround a glossy, cup-shaped dark plum nectar ring fringed by ten short curved stamens.',
+      },
+      {
+        x: 31,
+        y: 63,
+        label: 'Aromatic pine-needle foliage',
+        note: 'Fine, needle-like green leaves tipped with tiny hooks clasp the slender woody branchlets and release a crisp citrus-pine scent when brushed.',
+      },
+      {
+        x: 74,
+        y: 82,
+        label: 'Cup, bud & ovary dissection',
+        note: 'The lower study lays out an enlarged face-on blossom, a pearly pink bud, a single needle leaf, and a sliced floral cup.',
+      },
+    ],
+    paragraphs: [
+      'Endemic to the windswept coastal sandplains around Geraldton in Western Australia, waxflower brings a quiet, porcelain delicacy to the coldest months of the florist calendar. Along slender woody twigs clothed in fine, aromatic pine-like needles, dozens of rounded blush-rose buds open into five-petaled blossoms whose petals feel sculpted from cool beeswax around a glistening plum nectar cup.',
+      'Because its cut boughs endure gracefully in water for two weeks without wilting, floral tradition adopted Geraldton waxflower as a steadfast emblem of lasting love, patience, and good fortune—often woven into bridal bouquets as a gentle promise of devotion that outlasts the season.',
+    ],
+    epigraph: '“Love is not love / Which alters when it alteration finds, / Or bends with the remover to remove.”',
+    epigraphSource: 'William Shakespeare, Sonnet 116 (1609)',
+  },
 ];
