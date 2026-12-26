@@ -1626,6 +1626,64 @@ export const MARKET_FLORIST_PROFILES: FloristProfile[] = [
     motif: 'cloud',
     marketSeasons: ['winter', 'spring', 'year-round'],
   },
+  {
+    flowerId: 'yarrow',
+    role: 'filler',
+    availability: 'Seasonal market favorite',
+    stemClass: 'herbaceous',
+    vaseLife: '7–10 days (also dries cleanly)',
+    vaseLifeDays: [7, 10],
+    waterDepth: 'shallow',
+    waterNote: '3 in cool fresh water; strip feathery lower leaves to keep water clear',
+    colorHue: 44,
+    colorFamily: 'Golden Ochre & Cream',
+    tonalValue: 'mid',
+    isNeutral: false,
+    swatchHex: '#C79628',
+    styleWorld: 'meadow',
+    transitRating: 'sturdy',
+    giftNote:
+      'Stiff stems and flat-topped clusters travel effortlessly without bruising, bridging rustic focal blooms and drying gracefully after the vase fades.',
+    buyingTip:
+      'Look for firm, wide flower plates where most tiny florets are freshly open and bright, before pollen dust turns brownish.',
+    conditioningTip:
+      'Strip all feathery foliage from the lower half of the stem, cut at 45°, and stand in shallow cool water with flower food.',
+    placementNote:
+      'Weave 4–6 flat-topped clusters at staggered heights near the vase collar to give rounded focal blooms crisp horizontal landing pads.',
+    idealStems: '4–6 stems',
+    heightRatio: 1.44,
+    motif: 'cloud',
+    marketSeasons: ['summer', 'autumn'],
+  },
+  {
+    flowerId: 'zinnia',
+    role: 'focal',
+    availability: 'Seasonal market favorite',
+    stemClass: 'hollow',
+    vaseLife: '6–9 days',
+    vaseLifeDays: [6, 9],
+    waterDepth: 'shallow',
+    waterNote: '3 in clean cool water refreshed every 2 days; change promptly if cloudy',
+    colorHue: 350,
+    colorFamily: 'Coral Crimson',
+    tonalValue: 'mid',
+    isNeutral: false,
+    swatchHex: '#C44558',
+    styleWorld: 'garden',
+    transitRating: 'sturdy',
+    giftNote:
+      'Crisp, papery petals and sturdy stems hold up admirably in hand-tied bouquets—strip all rough clasping leaves below the twine.',
+    buyingTip:
+      'Test firmness with the classic "wiggle test" just below the neck: a fresh zinnia stays rigid like a pencil rather than nodding.',
+    conditioningTip:
+      'Remove all rough lower leaves completely (they sour water quickly), recut at 45°, and hydrate deeply in clean cool water.',
+    placementNote:
+      'Seat 5–7 sculptural coral domes at varied heights near the rim and heart so their tiered faces catch light beside airy meadow stems.',
+    idealStems: '5–7 stems',
+    heightRatio: 1.38,
+    motif: 'dome',
+    marketSeasons: ['summer', 'autumn'],
+  },
 ];
 
 export const FLORIST_PROFILE_MAP: Record<string, FloristProfile> =
