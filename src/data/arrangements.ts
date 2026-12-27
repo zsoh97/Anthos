@@ -1858,6 +1858,122 @@ export const MARKET_FLORIST_PROFILES: FloristProfile[] = [
     motif: 'spike',
     marketSeasons: ['spring', 'summer'],
   },
+  {
+    flowerId: 'globe-thistle',
+    role: 'line',
+    availability: 'Seasonal market favorite',
+    stemClass: 'herbaceous',
+    vaseLife: '10–14 days (dries cleanly)',
+    vaseLifeDays: [10, 14],
+    waterDepth: 'medium',
+    waterNote: '4 in fresh cool water; strip lower prickly leaves before placing',
+    colorHue: 218,
+    colorFamily: 'Steel Blue',
+    tonalValue: 'mid',
+    isNeutral: false,
+    swatchHex: '#4769A6',
+    styleWorld: 'meadow',
+    transitRating: 'sturdy',
+    giftNote:
+      'Virtually indestructible sphere that travels cleanly in hand-tied wraps and dries true steel-blue on the stem—wear light florist gloves when stripping lower prickly leaves.',
+    buyingTip:
+      'Select round globes showing 40–70% open violet-blue star florets atop firm, straight silvery stems.',
+    conditioningTip:
+      'Strip all thorny lower foliage cleanly, recut stems at 45°, and place directly into fresh cool water.',
+    placementNote:
+      'Dot steel-blue spheres at stepped heights slightly above rounded focals for crisp geometric contrast.',
+    idealStems: '4–6 stems',
+    heightRatio: 1.62,
+    motif: 'dome',
+    marketSeasons: ['summer', 'autumn'],
+  },
+  {
+    flowerId: 'heliconia',
+    role: 'line',
+    availability: 'Specialty florist cut',
+    stemClass: 'woody',
+    vaseLife: '14–21 days',
+    vaseLifeDays: [14, 21],
+    waterDepth: 'deep',
+    waterNote: '5–6 in tepid-to-cool water; mist waxy bracts lightly in dry rooms',
+    colorHue: 2,
+    colorFamily: 'Crimson & Canary',
+    tonalValue: 'deep',
+    isNeutral: false,
+    swatchHex: '#B82924',
+    styleWorld: 'tropical',
+    transitRating: 'sturdy',
+    giftNote:
+      'Showstopping long-lasting tropical sculpture—wrap gently in wide kraft sleeves so the pendulous crimson-and-yellow bract cascade hangs free without bruising.',
+    buyingTip:
+      'Choose heavy stalks with glossy, unblemished crimson bracts sharply tipped in canary-yellow and emerald.',
+    conditioningTip:
+      'Recut thick fibrous stalks at a long slant with sharp shears, keep away from cold drafts below 55°F, and wipe bracts with a damp cloth for gallery sheen.',
+    placementNote:
+      'Anchor in a tall heavy cylinder or weighted compote so the pendulous lobster-claw cascade drapes cleanly over the vessel rim.',
+    idealStems: '2–3 stems',
+    heightRatio: 1.78,
+    motif: 'branch',
+    marketSeasons: ['summer', 'year-round'],
+  },
+  {
+    flowerId: 'kangaroo-paw',
+    role: 'line',
+    availability: 'Year-round staple',
+    stemClass: 'herbaceous',
+    vaseLife: '10–14 days',
+    vaseLifeDays: [10, 14],
+    waterDepth: 'medium',
+    waterNote: '4 in clean cool water; velvety stems resist clouding water',
+    colorHue: 8,
+    colorFamily: 'Brick Crimson & Lime',
+    tonalValue: 'mid',
+    isNeutral: false,
+    swatchHex: '#B34332',
+    styleWorld: 'architectural',
+    transitRating: 'sturdy',
+    giftNote:
+      'Tactile, modern traveler whose plush crimson-and-chartreuse claws last two weeks and dry gracefully—great conversation piece in contemporary wraps.',
+    buyingTip:
+      'Pick branching stalks with plump brick-crimson velvet buds and at least a few freshly split chartreuse claws at the tips.',
+    conditioningTip:
+      'Remove any bruised basal leaf sheaths below the waterline and give a crisp 45° trim with sharp snips.',
+    placementNote:
+      'Angle 3–5 forked stalks along the upper silhouette so their curved claws dance above rounder garden blooms.',
+    idealStems: '3–5 stems',
+    heightRatio: 1.72,
+    motif: 'spike',
+    marketSeasons: ['spring', 'summer', 'year-round'],
+  },
+  {
+    flowerId: 'olive-blossom',
+    role: 'branch',
+    availability: 'Year-round staple',
+    stemClass: 'woody',
+    vaseLife: '12–18 days (dries silvery)',
+    vaseLifeDays: [12, 18],
+    waterDepth: 'deep',
+    waterNote: '5 in fresh water; woody Mediterranean stems stay crisp for weeks',
+    colorHue: null,
+    colorFamily: 'Silvery Sage',
+    tonalValue: 'mid',
+    isNeutral: true,
+    swatchHex: '#6E7F5A',
+    styleWorld: 'garden',
+    transitRating: 'sturdy',
+    giftNote:
+      'Timeless silvery-sage foliage backbone that wraps effortlessly around delicate focal blooms and dries softly into an heirloom mantelpiece bough.',
+    buyingTip:
+      'Look for supple, well-branched twigs thick with two-toned sage-and-silver leaves (plus green olives or spring blossoms when in season).',
+    conditioningTip:
+      'Strip all leaves from the lower 5–6 inches, recut woody bases at a sharp slant, and split the bottom ½ inch vertically for steady hydration.',
+    placementNote:
+      'Crisscross 4–6 airy olive boughs first around the pitcher lip to establish a natural foam-free lattice with gentle Mediterranean drape.',
+    idealStems: '4–6 stems',
+    heightRatio: 1.64,
+    motif: 'branch',
+    marketSeasons: ['spring', 'year-round'],
+  },
 ];
 
 export const FLORIST_PROFILE_MAP: Record<string, FloristProfile> =
