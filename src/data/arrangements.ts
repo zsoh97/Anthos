@@ -2149,6 +2149,93 @@ export const MARKET_FLORIST_PROFILES: FloristProfile[] = [
     motif: 'star',
     marketSeasons: ['summer', 'year-round'],
   },
+  {
+    flowerId: 'safflower',
+    role: 'filler',
+    availability: 'Seasonal market favorite',
+    stemClass: 'herbaceous',
+    vaseLife: '7–10 days (dries cleanly)',
+    vaseLifeDays: [7, 10],
+    waterDepth: 'medium',
+    waterNote: '4 in fresh cool water; strip spiny lower leaves cleanly to keep water clear',
+    colorHue: 23,
+    colorFamily: 'Saffron Tangerine',
+    tonalValue: 'mid',
+    isNeutral: false,
+    swatchHex: '#CC5E1B',
+    styleWorld: 'meadow',
+    transitRating: 'sturdy',
+    giftNote:
+      'Virtually crush-proof autumn accent—stiff branching stems and spiny green goblets travel effortlessly in paper wraps and dry true orange.',
+    buyingTip:
+      'Choose straight, sturdy stems whose saffron-orange tuft florets are freshly emerged and bright, with crisp unbrowned spiny bracts.',
+    conditioningTip:
+      'Wear light gloves to strip spiny leaves from the lower half of the stem, cut 1 inch at a 45° slant, and hydrate in cool water with flower food.',
+    placementNote:
+      'Dot 4–6 fiery tufts at staggered heights around warm dahlias, roses, or bronze foliage for crisp harvest energy.',
+    idealStems: '4–6 stems',
+    heightRatio: 1.48,
+    motif: 'dome',
+    marketSeasons: ['summer', 'autumn'],
+  },
+  {
+    flowerId: 'veronica',
+    role: 'line',
+    availability: 'Year-round staple',
+    stemClass: 'herbaceous',
+    vaseLife: '7–10 days',
+    vaseLifeDays: [7, 10],
+    waterDepth: 'medium',
+    waterNote: '4 in cool fresh water; soft spire tips droop quickly if stems go dry',
+    colorHue: 229,
+    colorFamily: 'Cobalt Violet',
+    tonalValue: 'deep',
+    isNeutral: false,
+    swatchHex: '#4A599E',
+    styleWorld: 'meadow',
+    transitRating: 'moderate',
+    giftNote:
+      'Graceful cobalt spire for hand-tied gifts—hydrate deeply before wrapping so the delicate upper tips stay crisp and arched rather than nodding.',
+    buyingTip:
+      'Select crisp spires where the lower third of florets has opened deep cobalt-violet and upper tips remain upright, never limp or hooked.',
+    conditioningTip:
+      'Strip all toothed leaves below the waterline, recut stems at 45° under cool water, and hydrate deeply for 3 hours before arranging.',
+    placementNote:
+      'Angle 5–8 curving spires outward and upward around rounded focals to give garden and meadow bouquets airy linear rhythm.',
+    idealStems: '5–8 stems',
+    heightRatio: 1.72,
+    motif: 'spike',
+    marketSeasons: ['spring', 'summer', 'year-round'],
+  },
+  {
+    flowerId: 'witch-hazel',
+    role: 'branch',
+    availability: 'Specialty florist cut',
+    stemClass: 'woody',
+    vaseLife: '7–12 days',
+    vaseLifeDays: [7, 12],
+    waterDepth: 'deep',
+    waterNote: '5–6 in tepid water; crush or split woody stem ends vertically for uptake',
+    colorHue: 46,
+    colorFamily: 'Lemon Gold',
+    tonalValue: 'light',
+    isNeutral: false,
+    swatchHex: '#BA9224',
+    styleWorld: 'architectural',
+    transitRating: 'sturdy',
+    giftNote:
+      'Luminous midwinter architectural bough—bare zigzag twigs carry crinkled yellow ribbons cleanly through cold deliveries with spicy clove-citrus scent.',
+    buyingTip:
+      'Look for sculptural forked winter branches densely beaded with plump wine-brown calyx buds just beginning to uncurl their yellow ribbons.',
+    conditioningTip:
+      'Recut woody bases at a steep diagonal, split the bottom ½ inch vertically with sharp pruners, and stand in deep tepid water.',
+    placementNote:
+      'Seat 3–5 angular branches off-center in a stoneware pitcher or heavy kenzan first so their lemon-gold winter stars float freely in space.',
+    idealStems: '3–5 branches',
+    heightRatio: 1.84,
+    motif: 'branch',
+    marketSeasons: ['winter'],
+  },
 ];
 
 export const FLORIST_PROFILE_MAP: Record<string, FloristProfile> =
