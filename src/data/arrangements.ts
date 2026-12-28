@@ -2526,6 +2526,65 @@ export const MARKET_FLORIST_PROFILES: FloristProfile[] = [
     motif: 'spike',
     marketSeasons: ['spring'],
   },
+  {
+    flowerId: 'cymbidium',
+    role: 'line',
+    availability: 'Specialty florist cut',
+    stemClass: 'herbaceous',
+    vaseLife: '14–21 days',
+    vaseLifeDays: [14, 21],
+    waterDepth: 'medium',
+    waterNote: '4 in fresh tepid water; clean stem ends keep waxy blossoms crisp for weeks',
+    colorHue: 74,
+    colorFamily: 'Chartreuse Jade',
+    tonalValue: 'mid',
+    isNeutral: false,
+    swatchHex: '#75853E',
+    styleWorld: 'architectural',
+    chemistry: 'ethylene-sensitive',
+    transitRating: 'sturdy',
+    giftNote:
+      'Remarkably long-lived sculptural spike—thick waxy chartreuse-and-crimson blooms travel securely and brighten winter rooms for up to three weeks.',
+    buyingTip:
+      'Choose arching stems where most lower blossoms are fully open and crisp without bruised margins, and the top one or two buds remain plump.',
+    conditioningTip:
+      'Make a sharp diagonal cut under tepid water, refresh the vase every three days, and keep well away from ripening fruit bowls.',
+    placementNote:
+      'Angle 2–3 sweeping Cymbidium spikes asymmetrically over the vessel rim so their crimson-chevroned lips face the viewer cleanly.',
+    idealStems: '2–3 stems',
+    heightRatio: 1.78,
+    motif: 'spike',
+    marketSeasons: ['winter', 'spring'],
+  },
+  {
+    flowerId: 'english-ivy',
+    role: 'branch',
+    availability: 'Year-round staple',
+    stemClass: 'woody',
+    vaseLife: '14–21 days',
+    vaseLifeDays: [14, 21],
+    waterDepth: 'medium',
+    waterNote: '4 in cool water; strip lower leaves cleanly so woody vines stay fresh',
+    colorHue: null,
+    colorFamily: 'Evergreen Neutral',
+    tonalValue: 'deep',
+    isNeutral: true,
+    swatchHex: '#486B46',
+    styleWorld: 'garden',
+    transitRating: 'sturdy',
+    giftNote:
+      'Classic cascading garland foliage—pliable dark silver-veined vines wrap hand-tied bouquets effortlessly and last for weeks without wilting.',
+    buyingTip:
+      'Look for supple trailing runners with deep glossy leaves free of dry brown edges, or mature berried stems in autumn and winter.',
+    conditioningTip:
+      'Strip leaves from the bottom 4–5 inches, recut woody ends at 45°, and submerge wilted runners briefly in cool water to plump.',
+    placementNote:
+      'Trail 3–5 ivy vines gracefully over the low side of a compote or pitcher rim to soften hard vessel edges and echo an overgrown garden wall.',
+    idealStems: '3–5 vines',
+    heightRatio: 1.42,
+    motif: 'branch',
+    marketSeasons: ['year-round', 'autumn', 'winter'],
+  },
 ];
 
 export const FLORIST_PROFILE_MAP: Record<string, FloristProfile> =
