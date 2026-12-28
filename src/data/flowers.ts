@@ -7585,4 +7585,42 @@ export const FLOWERS: Flower[] = [
     epigraph: '“The last lone aster is gone; / The flowers of the witch-hazel wither;”',
     epigraphSource: 'Robert Frost, “Reluctance” (1913)',
   },
+  {
+    id: 'tweedia',
+    plate: 'PLATE CC',
+    name: 'Tweedia',
+    latin: 'Oxypetalum coeruleum',
+    family: 'Apocynaceae',
+    season: 'Summer',
+    meaning: 'Trust · Clear Skies',
+    sentiments: ['Trust', 'Serenity', 'Hope', 'Loyalty', 'Constancy'],
+    accent: '#4D89A8',
+    image: '/plates/tweedia.jpg',
+    pins: [
+      {
+        x: 54,
+        y: 26,
+        label: 'Powdery turquoise star & pale corona',
+        note: 'Five-pointed robin’s-egg blue star petals open from rose-tinted buds around a raised, five-parted pale sky-blue crown.',
+      },
+      {
+        x: 29,
+        y: 77,
+        label: 'Velvety heart-shaped leaves',
+        note: 'Opposite grey-green cordate leaves and slender twining stems wear a soft, downy nap typical of southern star milkweeds.',
+      },
+      {
+        x: 74,
+        y: 81,
+        label: 'Corona, pod & bud dissection study',
+        note: 'The lower study isolates a single five-pointed star blossom and corona beside the slender tapered follicle pod and sliced bud.',
+      },
+    ],
+    paragraphs: [
+      'Collected near Buenos Aires in the 1830s by Scottish gardener James Tweedie and christened southern star, Oxypetalum coeruleum achieves one of the truest powdery turquoise-blues in the entire floral kingdom. Along slender, softly downy stems clothed in opposite velvety heart-shaped leaves, clusters of dusky rose-tinted buds unfurl into crisp five-pointed robin’s-egg stars centered with an architectural pale sky-blue corona, slowly deepening toward lavender-slate as each blossom matures.',
+      'Prized by florists whenever an arrangement calls for an effortless touch of “something blue,” its clear celestial tone settles naturally beside blush garden roses, ivory ranunculus, or wild meadow grasses. In flower symbolism, tweedia speaks of steady trust, clear skies after storm, and quiet, unwavering loyalty.',
+    ],
+    epigraph: '“The lovely sky-blue flowers of this novel plant, will secure for it a place in every well-selected respectable collection.”',
+    epigraphSource: 'Benjamin Maund, The Floral Register (c. 1838)',
+  },
 ];

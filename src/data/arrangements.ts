@@ -2236,6 +2236,35 @@ export const MARKET_FLORIST_PROFILES: FloristProfile[] = [
     motif: 'branch',
     marketSeasons: ['winter'],
   },
+  {
+    flowerId: 'tweedia',
+    role: 'filler',
+    availability: 'Specialty florist cut',
+    stemClass: 'herbaceous',
+    vaseLife: '5–8 days',
+    vaseLifeDays: [5, 8],
+    waterDepth: 'medium',
+    waterNote: '4 in fresh cool water; seal milky stem ends briefly before hydrating',
+    colorHue: 200,
+    colorFamily: 'Robin’s-Egg Blue',
+    tonalValue: 'light',
+    isNeutral: false,
+    swatchHex: '#4D89A8',
+    styleWorld: 'garden',
+    transitRating: 'moderate',
+    giftNote:
+      'Beloved bridal and celebration “something blue”—velvety leaves and starry sky-blue clusters travel well in damp wraps once the milky sap is sealed.',
+    buyingTip:
+      'Choose stems with several freshly opened turquoise-blue stars and plump, rose-tinted buds; avoid stems with yellowing lower foliage.',
+    conditioningTip:
+      'Strip leaves below the waterline, recut at 45°, and dip stem tips in boiling water for 5 seconds (or sear briefly) to seal the milky sap before hydrating.',
+    placementNote:
+      'Weave 5–7 airy stems gently through blush garden roses, sweet peas, or ivory ranunculus so the sky-blue stars float near the rim.',
+    idealStems: '5–7 stems',
+    heightRatio: 1.38,
+    motif: 'star',
+    marketSeasons: ['spring', 'summer'],
+  },
 ];
 
 export const FLORIST_PROFILE_MAP: Record<string, FloristProfile> =
