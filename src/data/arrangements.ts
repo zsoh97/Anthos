@@ -2265,6 +2265,93 @@ export const MARKET_FLORIST_PROFILES: FloristProfile[] = [
     motif: 'star',
     marketSeasons: ['spring', 'summer'],
   },
+  {
+    flowerId: 'balloon-flower',
+    role: 'focal',
+    availability: 'Seasonal market favorite',
+    stemClass: 'herbaceous',
+    vaseLife: '7–10 days',
+    vaseLifeDays: [7, 10],
+    waterDepth: 'medium',
+    waterNote: '4 in fresh cool water; sear stem ends briefly to seal milky sap',
+    colorHue: 230,
+    colorFamily: 'Sapphire Violet',
+    tonalValue: 'deep',
+    isNeutral: false,
+    swatchHex: '#4359A6',
+    styleWorld: 'garden',
+    transitRating: 'moderate',
+    giftNote:
+      'Inflated balloon buds travel remarkably well in damp paper and pop open into dramatic sapphire stars in the recipient’s home.',
+    buyingTip:
+      'Choose stems carrying a mix of one or two open sapphire star cups and several plump, tautly inflated violet-blue balloon buds.',
+    conditioningTip:
+      'Strip lower toothed leaves, recut stems at 45°, and dip cut tips in boiling water for 5 seconds to seal the milky latex before hydrating.',
+    placementNote:
+      'Set 5–7 stems at mid-height around ivory or blush blooms so both the sculptural balloon buds and wide five-pointed stars catch the eye.',
+    idealStems: '5–7 stems',
+    heightRatio: 1.52,
+    motif: 'star',
+    marketSeasons: ['summer'],
+  },
+  {
+    flowerId: 'bay-laurel',
+    role: 'branch',
+    availability: 'Year-round staple',
+    stemClass: 'woody',
+    vaseLife: '14–21 days',
+    vaseLifeDays: [14, 21],
+    waterDepth: 'deep',
+    waterNote: '5–6 in fresh water; crush or split woody stem ends for steady uptake',
+    colorHue: null,
+    colorFamily: 'Evergreen Neutral',
+    tonalValue: 'deep',
+    isNeutral: true,
+    swatchHex: '#5A7348',
+    styleWorld: 'architectural',
+    transitRating: 'sturdy',
+    giftNote:
+      'Indestructible aromatic evergreen foliage—travels without wilting and brings crisp Mediterranean spice to hand-tied wraps.',
+    buyingTip:
+      'Look for firm woody boughs clothed in glossy, unblemished olive-green lance leaves with supple, resilient stems.',
+    conditioningTip:
+      'Strip leaves from the lower half of the stem, make a fresh diagonal cut, and split the woody base ½ inch vertically with pruners.',
+    placementNote:
+      'Build the vessel’s asymmetrical skeleton first with 3–5 arching bay boughs so heavier focal blooms lock effortlessly into the foliage.',
+    idealStems: '3–5 branches',
+    heightRatio: 1.72,
+    motif: 'branch',
+    marketSeasons: ['year-round', 'spring', 'autumn', 'winter'],
+  },
+  {
+    flowerId: 'bee-balm',
+    role: 'focal',
+    availability: 'Seasonal market favorite',
+    stemClass: 'herbaceous',
+    vaseLife: '5–7 days',
+    vaseLifeDays: [5, 7],
+    waterDepth: 'deep',
+    waterNote: '5 in cool clean water; square mint-family stems drink eagerly',
+    colorHue: 356,
+    colorFamily: 'Scarlet Red',
+    tonalValue: 'deep',
+    isNeutral: false,
+    swatchHex: '#B82E36',
+    styleWorld: 'meadow',
+    transitRating: 'moderate',
+    giftNote:
+      'Brings vivid scarlet energy and warm bergamot-mint fragrance to summer meadow bouquets when deeply pre-hydrated.',
+    buyingTip:
+      'Select freshly cut square stems with plump crimson flower crowns and crisp, mildew-free opposite leaves.',
+    conditioningTip:
+      'Strip all lower leaves (which foul vase water quickly), recut at 45° under water, and hydrate deeply in cool water for 2 hours.',
+    placementNote:
+      'Anchor 5–7 scarlet crowns at varied middle heights among airy grasses, yarrow, or chartreuse filler to echo a sunlit summer border.',
+    idealStems: '5–7 stems',
+    heightRatio: 1.48,
+    motif: 'dome',
+    marketSeasons: ['summer'],
+  },
 ];
 
 export const FLORIST_PROFILE_MAP: Record<string, FloristProfile> =
